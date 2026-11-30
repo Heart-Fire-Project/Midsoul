@@ -3,7 +3,7 @@ scoreboard players operation $value temp = @s entity_id
 execute as @e[tag=death_mark] if score @s entity_id = $value temp run tag @s add target
 tp @s @e[limit=1,tag=target]
 execute unless entity @e[tag=target] run tp @s @e[limit=1,tag=death_mark]
-kill @n[tag=death_mark]
+kill @e[tag=target]
 scoreboard players set @s state 1
 
 # 统计数据

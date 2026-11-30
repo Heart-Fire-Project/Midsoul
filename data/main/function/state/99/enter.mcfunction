@@ -16,5 +16,8 @@ execute if data storage ms:mode {logic:"1"} as @a[team=guardian] run function ma
 # 重设计分板
 scoreboard players set $5_ending tick.general 240
 
+# 前序判定中止
+return 99
+
 # 回归初心，最终循环
 execute if data storage ms:mode {logic:"1"} run function main:state/99/loop/1

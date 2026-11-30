@@ -11,6 +11,7 @@ execute as @s[team=guardian,scores={talent_2=1}] run function main:lib/action/bo
 # 7 | 自身被侦测范围 > 最终乘算
 execute as @s[team=soul,scores={talent_1=5},tag=sneaking] run function main:lib/action/bossbar/percent {type:"both",value:"-100",phase:"final"}
 execute as @s[team=soul,scores={talent_2=5},tag=sneaking] run function main:lib/action/bossbar/percent {type:"both",value:"-100",phase:"final"}
+execute as @s[team=soul,scores={state=1}] run function main:lib/action/bossbar/percent {type:"both",value:"-100",phase:"final"}
 
 # 8 | 导入最终结果并进行判定
 execute store result storage ms:temp heed double 0.01 run scoreboard players get @s temp

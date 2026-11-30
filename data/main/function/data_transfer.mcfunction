@@ -28,8 +28,10 @@ $scoreboard players operation $(to) stat.adv_pt += $(from) stat.adv_pt
 $scoreboard players operation $(to) stat.rating > $(from) stat.rating
 $scoreboard players operation $(to) stat.single_record > $(from) stat.single_record
 $scoreboard players operation $(to) stat.rating_record > $(from) stat.rating_record
-$execute unless score $(from) stat.parkour_5 matches ..-1 run scoreboard players operation $(to) stat.parkour_5 < $(from) stat.parkour_5
-$execute unless score $(from) stat.parkour_7 matches ..-1 run scoreboard players operation $(to) stat.parkour_7 < $(from) stat.parkour_7
+$execute unless score $(from) stat.parkour_5 matches ..-1 if score $(to) stat.parkour_5 matches ..-1 run scoreboard players operation $(to) stat.parkour_5 = $(from) stat.parkour_5
+$execute unless score $(from) stat.parkour_5 matches ..-1 unless score $(to) stat.parkour_5 matches ..-1 run scoreboard players operation $(to) stat.parkour_5 < $(from) stat.parkour_5
+$execute unless score $(from) stat.parkour_7 matches ..-1 if score $(to) stat.parkour_7 matches ..-1 run scoreboard players operation $(to) stat.parkour_7 = $(from) stat.parkour_7
+$execute unless score $(from) stat.parkour_7 matches ..-1 unless score $(to) stat.parkour_7 matches ..-1 run scoreboard players operation $(to) stat.parkour_7 < $(from) stat.parkour_7
 
 # 删号
 $scoreboard players reset $(from)

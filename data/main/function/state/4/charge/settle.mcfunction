@@ -28,7 +28,7 @@ execute if score $4_finale state matches 1 if entity @s[scores={tick.interact=..
 
 # 充能进度结算 | 求平均值，再乘相应倍率
 # 交互人数 |   1   |   2   |   3   |   4
-# 进度倍率 |  1.0  |  1.3  |  1.5  |  1.6
+# 提升倍率 |  00%  |  25%  |  40%  |  50%
 scoreboard players set $plus temp 0
 execute as @a[tag=interact_purple,tag=interacting_p,distance=..0.7] run scoreboard players operation $plus temp += @s temp
 scoreboard players operation $plus temp /= $num temp
